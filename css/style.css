@@ -1323,3 +1323,105 @@ a {
   visibility: visible;
   transform: translateY(0);
 }
+
+/* ==========================================================================
+   Thank You Page
+   ========================================================================== */
+.dg-thankyou-section {
+  position: relative;
+  min-height: calc(100vh - 180px);
+  display: flex;
+  align-items: center;
+  padding: 4.5rem 0;
+  background: radial-gradient(circle at top center, rgba(234, 179, 56, 0.12), transparent 52%), var(--dg-bg-dark);
+  overflow-x: clip;
+}
+
+.dg-thankyou-glow {
+  position: absolute;
+  width: 480px;
+  height: 480px;
+  top: -140px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: radial-gradient(circle, rgba(234, 179, 56, 0.16) 0%, rgba(7, 8, 10, 0) 70%);
+  pointer-events: none;
+}
+
+.dg-thankyou-card {
+  position: relative;
+  background: linear-gradient(170deg, #13161f 0%, #090b10 100%);
+  border: 1px solid var(--dg-border-gold);
+  border-radius: var(--dg-radius-lg);
+  padding: 3rem 2.25rem;
+  box-shadow: var(--dg-shadow-card);
+  overflow: hidden;
+}
+
+@media (max-width: 575.98px) {
+  .dg-thankyou-card {
+    padding: 2.25rem 1.35rem;
+  }
+}
+
+.dg-thankyou-badge {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: var(--dg-gold-gradient);
+  color: #100c04;
+  font-size: 2.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 10px rgba(234, 179, 56, 0.14), var(--dg-shadow-gold);
+}
+
+.dg-thankyou-pill {
+  display: inline-block;
+  background: rgba(234, 179, 56, 0.13);
+  border: 1px solid rgba(234, 179, 56, 0.35);
+  color: var(--dg-gold-100);
+  font-size: 0.88rem;
+  padding: 0.42rem 1rem;
+  border-radius: var(--dg-radius-pill);
+}
+
+.dg-next-step-box {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--dg-radius-md);
+  padding: 1.2rem;
+  height: 100%;
+}
+
+.dg-next-step-num {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: var(--dg-gold-300);
+  margin-bottom: 0.45rem;
+}
+
+.dg-thankyou-footer-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dg-thankyou-contact-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #dce1ea;
+  font-size: 0.94rem;
+  font-weight: 500;
+}
+
+.dg-thankyou-contact-item:hover {
+  color: var(--dg-gold-300);
+}

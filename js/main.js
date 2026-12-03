@@ -189,34 +189,98 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   /* ------------------------------------------------------------------------
-     5. Bootstrap Form Validation & Instant Submission Feedback
+     5. Live Input Sanitization & Bootstrap Form Validation
      ------------------------------------------------------------------------ */
-  const setupValidatedForm = (formId, alertId) => {
+  const validateAlphaInput = (input) => {
+    const cleaned = input.value.replace(/[^A-Za-z\s]/g, "").replace(/^\s+/, "");
+    if (cleaned !== input.value) {
+      input.value = cleaned;
+    }
+    const trimmedLetters = input.value.replace(/\s+/g, "");
+    if (input.value.trim().length === 0) {
+      input.setCustomValidity("Name is required.");
+    } else if (!/^[A-Za-z\s]+$/.test(input.value) || trimmedLetters.length < 2) {
+      input.setCustomValidity("Please enter at least 2 alphabetic characters.");
+    } else {
+      input.setCustomValidity("");
+    }
+  };
+
+  const validateDigitsInput = (input) => {
+    const cleaned = input.value.replace(/\D/g, "").slice(0, 15);
+    if (cleaned !== input.value) {
+      input.value = cleaned;
+    }
+    if (input.value.length === 0) {
+      input.setCustomValidity("Phone number is required.");
+    } else if (!/^\d{10,15}$/.test(input.value)) {
+      input.setCustomValidity("Phone number must contain 10 to 15 digits only.");
+    } else {
+      input.setCustomValidity("");
+    }
+  };
+
+  document.querySelectorAll('[data-validate="alpha"]').forEach((input) => {
+    input.addEventListener("input", () => validateAlphaInput(input));
+  });
+
+  document.querySelectorAll('[data-validate="digits"]').forEach((input) => {
+    input.addEventListener("input", () => validateDigitsInput(input));
+  });
+
+  const setupValidatedForm = (formId, nameInputId, serviceInputId) => {
     const form = document.getElementById(formId);
-    const alertBox = document.getElementById(alertId);
     if (!form) return;
 
     form.addEventListener("submit", (event) => {
       event.preventDefault();
       event.stopPropagation();
 
+      form.querySelectorAll('[data-validate="alpha"]').forEach(validateAlphaInput);
+      form.querySelectorAll('[data-validate="digits"]').forEach(validateDigitsInput);
+
       if (!form.checkValidity()) {
         form.classList.add("was-validated");
         return;
       }
 
+      const nameVal = document.getElementById(nameInputId)?.value.trim() || "";
+      const serviceVal = document.getElementById(serviceInputId)?.value.trim() || "";
+
       form.classList.remove("was-validated");
       form.reset();
 
-      if (alertBox) {
-        alertBox.classList.remove("d-none");
-        setTimeout(() => {
-          alertBox.classList.add("d-none");
-        }, 6000);
-      }
+      const params = new URLSearchParams();
+      if (nameVal) params.set("name", nameVal);
+      if (serviceVal) params.set("service", serviceVal);
+
+      const query = params.toString();
+      window.location.href = query ? `thank-you.html?${query}` : "thank-you.html";
     });
   };
 
-  setupValidatedForm("contactForm", "contactSuccessAlert");
-  setupValidatedForm("modalConsultForm", "modalSuccessAlert");
+  setupValidatedForm("contactForm", "contactName", "contactProjectType");
+  setupValidatedForm("modalConsultForm", "modalName", "modalProject");
+
+  /* ------------------------------------------------------------------------
+     6. Personalize thank-you.html from URL query params (safe textContent)
+     ------------------------------------------------------------------------ */
+  const thankYouHeading = document.getElementById("thankYouHeading");
+  const thankYouServiceWrap = document.getElementById("thankYouServiceWrap");
+  const thankYouServiceName = document.getElementById("thankYouServiceName");
+
+  if (thankYouHeading) {
+    const params = new URLSearchParams(window.location.search);
+    const visitorName = params.get("name")?.trim();
+    const chosenService = params.get("service")?.trim();
+
+    if (visitorName) {
+      thankYouHeading.textContent = `Thank You, ${visitorName}!`;
+    }
+
+    if (chosenService && thankYouServiceWrap && thankYouServiceName) {
+      thankYouServiceName.textContent = chosenService;
+      thankYouServiceWrap.classList.remove("d-none");
+    }
+  }
 });
