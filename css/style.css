@@ -449,49 +449,6 @@ a {
   }
 }
 
-/* ==========================================================================
-   Trusted Brands Strip
-   ========================================================================== */
-.dg-brands-strip {
-  background-color: var(--dg-bg-white);
-  color: var(--dg-text-dark);
-  padding: 1.65rem 0;
-  border-bottom: 1px solid var(--dg-border-light);
-}
-
-.dg-brands-label {
-  font-size: 0.92rem;
-  font-weight: 700;
-  color: #202530;
-  line-height: 1.3;
-  border-right: 1px solid rgba(17, 20, 26, 0.12);
-  padding-right: 1.25rem;
-}
-
-@media (max-width: 991.98px) {
-  .dg-brands-label {
-    border-right: none;
-    padding-right: 0;
-    margin-bottom: 0.75rem;
-    text-align: center;
-  }
-}
-
-.dg-brand-logo-wrap {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.45rem 0.65rem;
-  opacity: 0.88;
-  transition: opacity 0.25s ease, transform 0.25s ease;
-}
-
-.dg-brand-logo-wrap:hover {
-  opacity: 1;
-  transform: translateY(-2px);
-}
-
-.dg-brand-logo-wrap svg,
 .dg-gold-swoosh svg {
   max-width: 100%;
   height: auto;
@@ -511,6 +468,7 @@ a {
    ========================================================================== */
 .dg-about {
   background-color: var(--dg-bg-elevated);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
   position: relative;
 }
 
