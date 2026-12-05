@@ -1505,3 +1505,124 @@ a {
   padding: 2.25rem;
   box-shadow: var(--dg-shadow-card);
 }
+
+/* ==========================================================================
+   Sticky Floating CTA Dock (Desktop: Right-Center | Mobile: Bottom Bar)
+   ========================================================================== */
+.dg-sticky-cta {
+  position: fixed;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1040;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.55rem;
+}
+
+.dg-sticky-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.65rem 0.95rem 0.65rem 1rem;
+  border-radius: 12px 0 0 12px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1.1;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: -6px 8px 22px rgba(0, 0, 0, 0.32);
+  transition: transform 0.22s ease, padding-right 0.22s ease, box-shadow 0.22s ease;
+}
+
+.dg-sticky-btn i {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.dg-sticky-btn:hover {
+  padding-right: 1.3rem;
+}
+
+.dg-cta-call {
+  background: rgba(14, 17, 24, 0.94);
+  color: #ffffff;
+  border: 1px solid rgba(234, 179, 56, 0.52);
+  border-right: none;
+}
+
+.dg-cta-call i {
+  color: var(--dg-gold-300);
+}
+
+.dg-cta-call:hover {
+  color: var(--dg-gold-100);
+  background: #161a24;
+}
+
+.dg-cta-whatsapp {
+  background: linear-gradient(135deg, #25d366 0%, #159946 100%);
+  color: #ffffff;
+}
+
+.dg-cta-whatsapp:hover {
+  color: #ffffff;
+  box-shadow: -6px 10px 26px rgba(37, 211, 102, 0.35);
+}
+
+.dg-cta-connect {
+  background: var(--dg-gold-gradient);
+  color: #100c04;
+}
+
+.dg-cta-connect:hover {
+  background: var(--dg-gold-gradient-hover);
+  color: #090702;
+  box-shadow: -6px 10px 26px rgba(234, 179, 56, 0.38);
+}
+
+@media (max-width: 991.98px) {
+  body {
+    padding-bottom: 66px;
+  }
+
+  .dg-sticky-cta {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transform: none;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.45rem;
+    padding: 0.5rem 0.6rem calc(0.5rem + env(safe-area-inset-bottom));
+    background: rgba(9, 11, 16, 0.96);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid rgba(234, 179, 56, 0.32);
+    box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.48);
+  }
+
+  .dg-sticky-btn {
+    width: 100%;
+    justify-content: center;
+    border-radius: 10px;
+    padding: 0.6rem 0.4rem;
+    font-size: 0.8rem;
+    box-shadow: none;
+  }
+
+  .dg-sticky-btn:hover {
+    padding-right: 0.4rem;
+  }
+
+  .dg-cta-call {
+    border-right: 1px solid rgba(234, 179, 56, 0.52);
+  }
+
+  .dg-back-to-top {
+    bottom: 4.85rem;
+    right: 0.85rem;
+  }
+}
