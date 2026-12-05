@@ -277,7 +277,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (serviceVal) params.set("service", serviceVal);
 
       const query = params.toString();
-      window.location.href = query ? `thank-you.html?${query}` : "thank-you.html";
+      window.location.href = query ? `thank-you?${query}` : "thank-you";
     });
   };
 
@@ -285,7 +285,7 @@ document.addEventListener("DOMContentLoaded", () => {
   setupValidatedForm("modalConsultForm", "modalName", "modalProject");
 
   /* ------------------------------------------------------------------------
-     6. Pre-fill ?service= on contact-us.html & Personalize thank-you.html
+     6. Pre-fill ?service= on contact-us & Personalize thank-you
      ------------------------------------------------------------------------ */
   const pageParams = new URLSearchParams(window.location.search);
   const contactProjectSelect = document.getElementById("contactProjectType");
