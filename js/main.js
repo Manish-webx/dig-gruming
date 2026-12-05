@@ -88,6 +88,28 @@ document.addEventListener("DOMContentLoaded", () => {
         "Community engagement & reputation management for active projects",
       ],
     },
+    "web-development": {
+      title: "Web Development",
+      description:
+        "Custom, responsive real estate websites and project landing pages engineered for fast loading speeds, interactive property showcases, and maximum lead conversion.",
+      bullets: [
+        "Mobile-first developer & project microsites built with clean responsive UI",
+        "Interactive floor plans, amenity galleries & brochure download flows",
+        "OTP-verified enquiry forms synced directly with your sales CRM",
+        "Core Web Vitals speed optimization to lower paid ad bounce rates",
+      ],
+    },
+    seo: {
+      title: "SEO",
+      description:
+        "Dominate organic Google Search and Map Pack results for high-intent locality and property-configuration searches—reducing long-term dependency on paid portals.",
+      bullets: [
+        "Hyper-local keyword & location landing page architecture",
+        "Google Business Profile & Map Pack optimization for site galleries",
+        "Technical SEO, schema markup & Core Web Vitals enhancements",
+        "Monthly keyword ranking, organic traffic & enquiry attribution reports",
+      ],
+    },
   };
 
   const serviceModalEl = document.getElementById("serviceDetailModal");

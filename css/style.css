@@ -1389,9 +1389,12 @@ a {
    ========================================================================== */
 .dg-page-hero {
   position: relative;
-  padding: 4.5rem 0 3.75rem;
-  background: radial-gradient(circle at top right, rgba(234, 179, 56, 0.14), transparent 52%), #07080a;
-  border-bottom: 1px solid rgba(234, 179, 56, 0.2);
+  padding: 4.25rem 0 3.75rem;
+  background:
+    radial-gradient(circle at top right, rgba(234, 179, 56, 0.22), transparent 52%),
+    linear-gradient(135deg, #fdfbf7 0%, #f6eedc 100%);
+  color: var(--dg-text-dark);
+  border-bottom: 2px solid rgba(217, 151, 34, 0.3);
   overflow: hidden;
 }
 
@@ -1401,27 +1404,33 @@ a {
   height: 460px;
   top: -160px;
   left: -100px;
-  background: radial-gradient(circle, rgba(234, 179, 56, 0.15) 0%, rgba(7, 8, 10, 0) 70%);
+  background: radial-gradient(circle, rgba(234, 179, 56, 0.18) 0%, rgba(253, 251, 247, 0) 70%);
   pointer-events: none;
+}
+
+.dg-page-hero-sub {
+  max-width: 650px;
+  color: #4f5868;
+  font-size: 1.05rem;
 }
 
 .dg-breadcrumb .breadcrumb-item,
 .dg-breadcrumb .breadcrumb-item a {
   font-size: 0.85rem;
-  color: var(--dg-text-muted-dark);
+  color: #5b6474;
 }
 
 .dg-breadcrumb .breadcrumb-item a:hover {
-  color: var(--dg-gold-300);
+  color: var(--dg-gold-600);
 }
 
 .dg-breadcrumb .breadcrumb-item.active {
-  color: var(--dg-gold-300);
-  font-weight: 600;
+  color: var(--dg-gold-600);
+  font-weight: 700;
 }
 
 .dg-breadcrumb .breadcrumb-item + .breadcrumb-item::before {
-  color: rgba(255, 255, 255, 0.35);
+  color: rgba(17, 20, 26, 0.35);
 }
 
 .dg-mission-section {
