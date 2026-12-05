@@ -2,5 +2,43 @@ User-agent: *
 Allow: /
 Disallow: /thank-you
 Disallow: /thank-you.html
+Disallow: /mail1.php
+
+# AI Search & Answer Engine Crawlers
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /thank-you
+Disallow: /mail1.php
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /thank-you
+Disallow: /mail1.php
+
+User-agent: GPTBot
+Allow: /
+Disallow: /thank-you
+Disallow: /mail1.php
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /thank-you
+Disallow: /mail1.php
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /thank-you
+Disallow: /mail1.php
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /thank-you
+Disallow: /mail1.php
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /thank-you
+Disallow: /mail1.php
 
 Sitemap: https://www.digitalgruming.com/sitemap.xml
+# LLM Context: https://www.digitalgruming.com/llms.txt

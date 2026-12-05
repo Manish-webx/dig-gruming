@@ -229,60 +229,66 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   const validateDigitsInput = (input) => {
-    const cleaned = input.value.replace(/\D/g, "").slice(0, 15);
+    const cleaned = input.value.replace(/\D/g, "").slice(0, 10);
     if (cleaned !== input.value) {
       input.value = cleaned;
     }
     if (input.value.length === 0) {
       input.setCustomValidity("Phone number is required.");
-    } else if (!/^\d{10,15}$/.test(input.value)) {
-      input.setCustomValidity("Phone number must contain 10 to 15 digits only.");
+    } else if (!/^\d{10}$/.test(input.value)) {
+      input.setCustomValidity("Phone number must be exactly 10 digits.");
     } else {
       input.setCustomValidity("");
     }
   };
 
   document.querySelectorAll('[data-validate="alpha"]').forEach((input) => {
+    input.addEventListener("keydown", (event) => {
+      if (event.ctrlKey || event.metaKey || event.altKey || event.key.length !== 1) return;
+      if (!/^[A-Za-z\s]$/.test(event.key)) {
+        event.preventDefault();
+      }
+    });
     input.addEventListener("input", () => validateAlphaInput(input));
   });
 
   document.querySelectorAll('[data-validate="digits"]').forEach((input) => {
+    input.addEventListener("keydown", (event) => {
+      if (event.ctrlKey || event.metaKey || event.altKey || event.key.length !== 1) return;
+      if (!/^\d$/.test(event.key)) {
+        event.preventDefault();
+      }
+    });
     input.addEventListener("input", () => validateDigitsInput(input));
   });
 
-  const setupValidatedForm = (formId, nameInputId, serviceInputId) => {
+  const setupValidatedForm = (formId) => {
     const form = document.getElementById(formId);
     if (!form) return;
 
     form.addEventListener("submit", (event) => {
-      event.preventDefault();
-      event.stopPropagation();
-
       form.querySelectorAll('[data-validate="alpha"]').forEach(validateAlphaInput);
       form.querySelectorAll('[data-validate="digits"]').forEach(validateDigitsInput);
 
       if (!form.checkValidity()) {
+        event.preventDefault();
+        event.stopPropagation();
         form.classList.add("was-validated");
         return;
       }
 
-      const nameVal = document.getElementById(nameInputId)?.value.trim() || "";
-      const serviceVal = document.getElementById(serviceInputId)?.value.trim() || "";
-
-      form.classList.remove("was-validated");
-      form.reset();
-
-      const params = new URLSearchParams();
-      if (nameVal) params.set("name", nameVal);
-      if (serviceVal) params.set("service", serviceVal);
-
-      const query = params.toString();
-      window.location.href = query ? `thank-you?${query}` : "thank-you";
+      const submitBtn = form.querySelector('button[type="submit"]');
+      if (submitBtn) {
+        submitBtn.innerHTML = 'Sending Enquiry... <span class="spinner-border spinner-border-sm ms-1" role="status" aria-hidden="true"></span>';
+        setTimeout(() => {
+          submitBtn.disabled = true;
+        }, 0);
+      }
     });
   };
 
-  setupValidatedForm("contactForm", "contactName", "contactProjectType");
-  setupValidatedForm("modalConsultForm", "modalName", "modalProject");
+  setupValidatedForm("contactForm");
+  setupValidatedForm("modalConsultForm");
 
   /* ------------------------------------------------------------------------
      6. Pre-fill ?service= on contact-us & Personalize thank-you

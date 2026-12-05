@@ -30,6 +30,7 @@
   <meta name="twitter:description"
     content="Built exclusively to turn property projects into qualified site visits and faster bookings." />
   <meta name="twitter:image" content="https://www.digitalgruming.com/assets/about-property.jpg" />
+  <link rel="alternate" type="text/plain" title="LLM Context" href="https://www.digitalgruming.com/llms.txt" />
 
   <!-- Structured Data (AboutPage & BreadcrumbList) -->
   <script type="application/ld+json">
@@ -40,7 +41,15 @@
         "@type": "AboutPage",
         "name": "About Digital Gruming",
         "url": "https://www.digitalgruming.com/about-us",
-        "description": "Dedicated real estate digital marketing agency turning property projects into qualified enquiries and site visits."
+        "description": "Dedicated real estate digital marketing agency turning property projects into qualified enquiries and site visits.",
+        "about": {
+          "@id": "https://www.digitalgruming.com/#organization",
+          "@type": "ProfessionalService",
+          "name": "Digital Gruming",
+          "url": "https://www.digitalgruming.com/",
+          "telephone": "+91-7042079328",
+          "email": "info@digitalgruming.com"
+        }
       },
       {
         "@type": "BreadcrumbList",
@@ -516,20 +525,21 @@
           <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
         </div>
         <div class="modal-body">
-          <form id="modalConsultForm" class="needs-validation" novalidate>
+          <form id="modalConsultForm" action="mail1.php" method="POST" class="needs-validation" novalidate>
+            <input type="hidden" name="form_source" value="Consultation Modal (About Us)" />
             <div class="mb-3">
               <label for="modalName" class="form-label small fw-semibold">Your Name *</label>
-              <input type="text" class="form-control" id="modalName" placeholder="Full Name" pattern="[A-Za-z\s]{2,}" data-validate="alpha" required />
+              <input type="text" class="form-control" id="modalName" name="name" placeholder="Full Name" pattern="[A-Za-z\s]{2,}" data-validate="alpha" required />
               <div class="invalid-feedback">Please enter your name using letters only (min 2 characters).</div>
             </div>
             <div class="mb-3">
               <label for="modalPhone" class="form-label small fw-semibold">Phone / WhatsApp Number *</label>
-              <input type="tel" class="form-control" id="modalPhone" placeholder="e.g. 7042079328" inputmode="numeric" pattern="[0-9]{10,15}" minlength="10" maxlength="15" data-validate="digits" required />
-              <div class="invalid-feedback">Please enter a valid phone number (10–15 digits only).</div>
+              <input type="tel" class="form-control" id="modalPhone" name="phone" placeholder="e.g. 7042079328" inputmode="numeric" pattern="[0-9]{10}" minlength="10" maxlength="10" data-validate="digits" required />
+              <div class="invalid-feedback">Please enter a valid 10-digit phone number (numbers only).</div>
             </div>
             <div class="mb-3">
               <label for="modalProject" class="form-label small fw-semibold">Project Type *</label>
-              <select class="form-select" id="modalProject" required>
+              <select class="form-select" id="modalProject" name="service" required>
                 <option value="" selected disabled>Select property category...</option>
                 <option value="Residential High-Rise">Residential High-Rise</option>
                 <option value="Luxury Villas / Plots">Luxury Villas / Plots</option>

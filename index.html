@@ -31,8 +31,9 @@
   <meta name="twitter:description"
     content="Performance-driven real estate digital marketing that helps property brands reach high-intent buyers and grow faster." />
   <meta name="twitter:image" content="https://www.digitalgruming.com/assets/hero-property.jpg" />
+  <link rel="alternate" type="text/plain" title="LLM Context" href="https://www.digitalgruming.com/llms.txt" />
 
-  <!-- Structured Data (Organization, WebSite & FAQPage) -->
+  <!-- Structured Data (Organization, OfferCatalog, HowTo, WebSite & FAQPage) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -41,19 +42,86 @@
         "@type": "ProfessionalService",
         "@id": "https://www.digitalgruming.com/#organization",
         "name": "Digital Gruming",
+        "alternateName": "Digital Gruming Real Estate Marketing Agency",
         "url": "https://www.digitalgruming.com/",
         "image": "https://www.digitalgruming.com/assets/hero-property.jpg",
-        "description": "Performance-driven real estate digital marketing agency specializing in Google Ads, Meta Ads, Social Media Optimization, Web Development, and SEO.",
+        "description": "Performance-driven real estate digital marketing agency specializing in Google Ads, Meta Ads, Social Media Optimization, Web Development, and SEO for property developers.",
         "telephone": "+91-7042079328",
         "email": "info@digitalgruming.com",
-        "areaServed": "IN",
+        "areaServed": [
+          { "@type": "Country", "name": "India" },
+          { "@type": "Place", "name": "NRI Corridors (UAE, Singapore, UK, North America)" }
+        ],
+        "knowsAbout": [
+          "Real Estate Digital Marketing",
+          "Real Estate Lead Generation",
+          "Google Ads for Real Estate",
+          "Meta Ads for Property Developers",
+          "Social Media Optimization",
+          "Real Estate Web Development",
+          "Real Estate SEO",
+          "WhatsApp and CRM Lead Automation"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+91-7042079328",
+          "email": "info@digitalgruming.com",
+          "contactType": "sales",
+          "availableLanguage": ["English", "Hindi"]
+        },
         "serviceType": [
           "Google Ads",
           "Meta Ads",
           "Social Media Optimization",
           "Web Development",
           "SEO"
-        ]
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Real Estate Digital Marketing Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Google Ads",
+                "description": "High-intent Search, Display, Map Pack, and YouTube campaigns for active homebuyers and NRI investors."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Meta Ads",
+                "description": "Facebook and Instagram architectural reels, carousel walkthroughs, and budget-qualified real estate lead generation."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Social Media Optimization",
+                "description": "Brand building and buyer engagement across Facebook, Instagram, LinkedIn, and YouTube."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Web Development",
+                "description": "Fast, mobile-first real estate websites and OTP-verified landing pages built to convert visitors into enquiries."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "SEO",
+                "description": "Organic search ranking and Google Business Profile optimization for high-intent local property searches."
+              }
+            }
+          ]
+        }
       },
       {
         "@type": "WebSite",
@@ -63,6 +131,53 @@
         "publisher": {
           "@id": "https://www.digitalgruming.com/#organization"
         }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.digitalgruming.com/#webpage",
+        "url": "https://www.digitalgruming.com/",
+        "name": "Digital Gruming | Real Estate Digital Marketing Agency",
+        "isPartOf": {
+          "@id": "https://www.digitalgruming.com/#website"
+        },
+        "about": {
+          "@id": "https://www.digitalgruming.com/#organization"
+        },
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [".dg-hero-title", ".dg-hero-subtitle", "#faqs .accordion-body"]
+        }
+      },
+      {
+        "@type": "HowTo",
+        "name": "A Smarter Way to Grow Real Estate Sales",
+        "description": "Digital Gruming's 4-step launch process for real estate developers.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Understand Your Project",
+            "text": "Audit inventory pricing, micro-market demand, and ideal buyer and NRI profiles."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Build the Strategy",
+            "text": "Craft high-converting landing pages, ad creatives, and instant CRM/WhatsApp flows."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Launch Campaigns",
+            "text": "Go live across Google, Meta and social channels with budget and OTP lead filters."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "Optimise & Scale",
+            "text": "Double down on campaigns driving real gallery walk-ins and closed unit bookings."
+          }
+        ]
       },
       {
         "@type": "FAQPage",
@@ -1074,32 +1189,33 @@
               Tell us about your property project and marketing goals.
             </p>
 
-            <form id="contactForm" class="needs-validation" novalidate>
+            <form id="contactForm" action="mail1.php" method="POST" class="needs-validation" novalidate>
+              <input type="hidden" name="form_source" value="Home Contact Form" />
               <div class="row g-3">
                 <div class="col-md-6">
                   <label for="contactName" class="form-label">Full Name *</label>
-                  <input type="text" class="form-control" id="contactName" placeholder="e.g. Rohan Sharma"
+                  <input type="text" class="form-control" id="contactName" name="name" placeholder="e.g. Rohan Sharma"
                     pattern="[A-Za-z\s]{2,}" data-validate="alpha" required />
                   <div class="invalid-feedback">Please enter your name using letters only (min 2 characters).</div>
                 </div>
 
                 <div class="col-md-6">
                   <label for="contactPhone" class="form-label">Phone / WhatsApp *</label>
-                  <input type="tel" class="form-control" id="contactPhone" placeholder="e.g. 7042079328"
-                    inputmode="numeric" pattern="[0-9]{10,15}" minlength="10" maxlength="15" data-validate="digits"
+                  <input type="tel" class="form-control" id="contactPhone" name="phone" placeholder="e.g. 7042079328"
+                    inputmode="numeric" pattern="[0-9]{10}" minlength="10" maxlength="10" data-validate="digits"
                     required />
-                  <div class="invalid-feedback">Please enter a valid phone number (10–15 digits only).</div>
+                  <div class="invalid-feedback">Please enter a valid 10-digit phone number (numbers only).</div>
                 </div>
 
                 <div class="col-md-6">
                   <label for="contactEmail" class="form-label">Work Email *</label>
-                  <input type="email" class="form-control" id="contactEmail" placeholder="name@company.com" required />
+                  <input type="email" class="form-control" id="contactEmail" name="email" placeholder="name@company.com" required />
                   <div class="invalid-feedback">Please provide a valid email address.</div>
                 </div>
 
                 <div class="col-md-6">
                   <label for="contactProjectType" class="form-label">Project / Service Interest *</label>
-                  <select class="form-select" id="contactProjectType" required>
+                  <select class="form-select" id="contactProjectType" name="service" required>
                     <option value="" selected disabled>Choose an option...</option>
                     <option value="Google Ads">Google Ads</option>
                     <option value="Meta Ads">Meta Ads</option>
@@ -1114,7 +1230,7 @@
 
                 <div class="col-12">
                   <label for="contactMessage" class="form-label">Project Details &amp; Location</label>
-                  <textarea class="form-control" id="contactMessage" rows="3"
+                  <textarea class="form-control" id="contactMessage" name="message" rows="3"
                     placeholder="Share project city, ticket size, launch stage, or monthly lead target..."></textarea>
                 </div>
 
@@ -1238,22 +1354,23 @@
           <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
         </div>
         <div class="modal-body">
-          <form id="modalConsultForm" class="needs-validation" novalidate>
+          <form id="modalConsultForm" action="mail1.php" method="POST" class="needs-validation" novalidate>
+            <input type="hidden" name="form_source" value="Consultation Modal (Home)" />
             <div class="mb-3">
               <label for="modalName" class="form-label small fw-semibold">Your Name *</label>
-              <input type="text" class="form-control" id="modalName" placeholder="Full Name" pattern="[A-Za-z\s]{2,}"
+              <input type="text" class="form-control" id="modalName" name="name" placeholder="Full Name" pattern="[A-Za-z\s]{2,}"
                 data-validate="alpha" required />
               <div class="invalid-feedback">Please enter your name using letters only (min 2 characters).</div>
             </div>
             <div class="mb-3">
               <label for="modalPhone" class="form-label small fw-semibold">Phone / WhatsApp Number *</label>
-              <input type="tel" class="form-control" id="modalPhone" placeholder="e.g. 7042079328" inputmode="numeric"
-                pattern="[0-9]{10,15}" minlength="10" maxlength="15" data-validate="digits" required />
-              <div class="invalid-feedback">Please enter a valid phone number (10–15 digits only).</div>
+              <input type="tel" class="form-control" id="modalPhone" name="phone" placeholder="e.g. 7042079328" inputmode="numeric"
+                pattern="[0-9]{10}" minlength="10" maxlength="10" data-validate="digits" required />
+              <div class="invalid-feedback">Please enter a valid 10-digit phone number (numbers only).</div>
             </div>
             <div class="mb-3">
               <label for="modalProject" class="form-label small fw-semibold">Project Type *</label>
-              <select class="form-select" id="modalProject" required>
+              <select class="form-select" id="modalProject" name="service" required>
                 <option value="" selected disabled>Select property category...</option>
                 <option value="Residential High-Rise">Residential High-Rise</option>
                 <option value="Luxury Villas / Plots">Luxury Villas / Plots</option>
