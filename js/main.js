@@ -263,16 +263,28 @@ document.addEventListener("DOMContentLoaded", () => {
   setupValidatedForm("modalConsultForm", "modalName", "modalProject");
 
   /* ------------------------------------------------------------------------
-     6. Personalize thank-you.html from URL query params (safe textContent)
+     6. Pre-fill ?service= on contact-us.html & Personalize thank-you.html
      ------------------------------------------------------------------------ */
+  const pageParams = new URLSearchParams(window.location.search);
+  const contactProjectSelect = document.getElementById("contactProjectType");
+  const queryService = pageParams.get("service")?.trim();
+
+  if (contactProjectSelect && queryService) {
+    const match = Array.from(contactProjectSelect.options).find(
+      (opt) => opt.value === queryService
+    );
+    if (match) {
+      contactProjectSelect.value = queryService;
+    }
+  }
+
   const thankYouHeading = document.getElementById("thankYouHeading");
   const thankYouServiceWrap = document.getElementById("thankYouServiceWrap");
   const thankYouServiceName = document.getElementById("thankYouServiceName");
 
   if (thankYouHeading) {
-    const params = new URLSearchParams(window.location.search);
-    const visitorName = params.get("name")?.trim();
-    const chosenService = params.get("service")?.trim();
+    const visitorName = pageParams.get("name")?.trim();
+    const chosenService = queryService;
 
     if (visitorName) {
       thankYouHeading.textContent = `Thank You, ${visitorName}!`;

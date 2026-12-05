@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Digital Gruming — Real Estate Digital Marketing Agency</title>
+  <meta
+    name="description"
+    content="Contact Digital Gruming to request a free real estate digital marketing consultation, campaign audit, or site-visit growth roadmap."
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- =====================================================================
+       Header & Responsive Navbar
+       ===================================================================== -->
+  <nav id="mainNavbar" class="navbar navbar-expand-xl dg-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand dg-brand" href="index.html" aria-label="Digital Gruming Home">
+        <svg width="46" height="38" viewBox="0 0 64 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="logoGold" x1="0" y1="0" x2="64" y2="52" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFE594" />
+              <stop offset="50%" stop-color="#F2B839" />
+              <stop offset="100%" stop-color="#BA7A12" />
+            </linearGradient>
+          </defs>
+          <path d="M18 33V16L25 12V31" stroke="url(#logoGold)" stroke-width="2.4" stroke-linejoin="round" />
+          <path d="M25 30V7L34 3V29" fill="url(#logoGold)" fill-opacity="0.22" stroke="url(#logoGold)" stroke-width="2.4" stroke-linejoin="round" />
+          <path d="M34 29V11L43 16V31" stroke="url(#logoGold)" stroke-width="2.4" stroke-linejoin="round" />
+          <path d="M43 32V20L50 24V34" stroke="url(#logoGold)" stroke-width="2.2" stroke-linejoin="round" />
+          <path d="M5 42C16 29 31 24 58 39" stroke="url(#logoGold)" stroke-width="3.2" stroke-linecap="round" />
+          <path d="M10 47C22 36 37 33 55 43" stroke="url(#logoGold)" stroke-width="2" stroke-linecap="round" stroke-opacity="0.7" />
+          <rect x="30" y="34" width="4" height="4" rx="0.8" fill="#FFE594" />
+          <rect x="36" y="34" width="4" height="4" rx="0.8" fill="#FFE594" />
+        </svg>
+        <div class="dg-brand-text">
+          <span class="dg-brand-name">Digital <span>Gruming</span></span>
+          <span class="dg-brand-tagline">Grow &bull; Connect &bull; Sell</span>
+        </div>
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto align-items-xl-center gap-xl-1 mt-3 mt-xl-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about-us.html">About Us</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle"
+              href="index.html#services"
+              id="servicesDropdown"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              Services
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+              <li><a class="dropdown-item" href="index.html#services">Google Ads</a></li>
+              <li><a class="dropdown-item" href="index.html#services">Meta Ads</a></li>
+              <li><a class="dropdown-item" href="index.html#services">Social Media Optimization</a></li>
+              <li><hr class="dropdown-divider border-secondary border-opacity-25" /></li>
+              <li><a class="dropdown-item fw-semibold text-gold" href="index.html#services">View All Services</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#why-us">Why Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#process">Our Process</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#testimonials">Testimonials</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#faqs">FAQs</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="contact-us.html" aria-current="page">Contact</a>
+          </li>
+        </ul>
+
+        <div class="d-grid d-xl-block mt-3 mt-xl-0">
+          <button
+            type="button"
+            class="btn btn-gold btn-nav-cta"
+            data-bs-toggle="modal"
+            data-bs-target="#consultationModal"
+          >
+            Get Free Consultation <i class="bi bi-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =====================================================================
+       Page Hero Banner
+       ===================================================================== -->
+  <section class="dg-page-hero">
+    <div class="dg-page-hero-glow" aria-hidden="true"></div>
+    <div class="container position-relative" style="z-index: 2;">
+      <nav aria-label="breadcrumb" class="mb-3">
+        <ol class="breadcrumb dg-breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Contact Us</li>
+        </ol>
+      </nav>
+      <span class="section-eyebrow">Contact Digital Gruming</span>
+      <h1 class="section-title display-5 text-white mb-3" style="max-width: 760px;">
+        Let&apos;s Turn Your Property Project Into <span class="text-gold-gradient">Powerful Sales</span>
+      </h1>
+      <p class="mb-0" style="max-width: 650px; color: #cfd5df; font-size: 1.05rem;">
+        Share your project location, configuration, and launch timeline. Our real estate growth strategists reply within
+        4 business hours.
+      </p>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       Contact Split Section
+       ===================================================================== -->
+  <section id="contact" class="dg-contact section-padding">
+    <div class="container">
+      <div class="row align-items-start gy-4 gy-lg-5 gx-4">
+        <div class="col-lg-5">
+          <div class="dg-grow-together-card mb-4">
+            <div class="dg-card-corner-accent" aria-hidden="true"></div>
+
+            <span class="section-eyebrow mb-2">Direct Strategy Desk</span>
+            <h2 class="dg-grow-together-title mb-2">
+              Let&apos;s Grow Your<br />
+              Real Estate <span class="text-gold-gradient">Business Together</span>
+            </h2>
+
+            <div class="dg-gold-swoosh mb-4" aria-hidden="true">
+              <svg width="230" height="14" viewBox="0 0 230 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="swooshGoldContact" x1="0" y1="7" x2="230" y2="7" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#FFE69A" />
+                    <stop offset="50%" stop-color="#F2B839" />
+                    <stop offset="100%" stop-color="#BA7A12" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <path d="M2 10C65 2 148 1 226 9C152 6 70 8 12 13L2 10Z" fill="url(#swooshGoldContact)" />
+              </svg>
+            </div>
+
+            <a href="tel:7042079328" class="dg-phone-pill mb-4">
+              <i class="bi bi-telephone-fill"></i>
+              <span>7042079328</span>
+            </a>
+
+            <div class="d-grid gap-3">
+              <a href="mailto:info@digitalgruming.com" class="dg-direct-link">
+                <span class="dg-direct-icon"><i class="bi bi-envelope-fill"></i></span>
+                <span>info@digitalgruming.com</span>
+              </a>
+
+              <a
+                href="https://www.digitalgruming.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="dg-direct-link"
+              >
+                <span class="dg-direct-icon"><i class="bi bi-globe"></i></span>
+                <span>www.digitalgruming.com</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Studio Hours & Response Card -->
+          <div class="dg-why-card">
+            <h3 class="h6 text-uppercase text-gold fw-bold mb-3">Agency Availability</h3>
+            <div class="d-grid gap-2 small" style="color: var(--dg-text-muted-dark);">
+              <div class="d-flex justify-content-between border-bottom border-secondary border-opacity-25 pb-2">
+                <span>Consultation Hours</span>
+                <strong class="text-white">Mon – Sat, 9:30 AM – 7:30 PM</strong>
+              </div>
+              <div class="d-flex justify-content-between border-bottom border-secondary border-opacity-25 pb-2">
+                <span>Average Response Time</span>
+                <strong class="text-white">Under 4 Business Hours</strong>
+              </div>
+              <div class="d-flex justify-content-between pt-1">
+                <span>Markets Served</span>
+                <strong class="text-white">Pan-India &amp; NRI Corridors</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="dg-contact-card">
+            <h2 class="h4 fw-bold text-white mb-1">Request Your Free Project Audit</h2>
+            <p class="small mb-4" style="color: var(--dg-text-muted-dark);">
+              Tell us about your property project and marketing objectives.
+            </p>
+
+            <form id="contactForm" class="needs-validation" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="contactName" class="form-label">Full Name *</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="contactName"
+                    placeholder="e.g. Rohan Sharma"
+                    pattern="[A-Za-z\s]{2,}"
+                    data-validate="alpha"
+                    required
+                  />
+                  <div class="invalid-feedback">Please enter your name using letters only (min 2 characters).</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="contactPhone" class="form-label">Phone / WhatsApp *</label>
+                  <input
+                    type="tel"
+                    class="form-control"
+                    id="contactPhone"
+                    placeholder="e.g. 7042079328"
+                    inputmode="numeric"
+                    pattern="[0-9]{10,15}"
+                    minlength="10"
+                    maxlength="15"
+                    data-validate="digits"
+                    required
+                  />
+                  <div class="invalid-feedback">Please enter a valid phone number (10–15 digits only).</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="contactEmail" class="form-label">Work Email *</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="contactEmail"
+                    placeholder="name@company.com"
+                    required
+                  />
+                  <div class="invalid-feedback">Please provide a valid email address.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="contactProjectType" class="form-label">Project / Service Interest *</label>
+                  <select class="form-select" id="contactProjectType" required>
+                    <option value="" selected disabled>Choose an option...</option>
+                    <option value="Google Ads">Google Ads</option>
+                    <option value="Meta Ads">Meta Ads</option>
+                    <option value="Social Media Optimization">Social Media Optimization</option>
+                    <option value="Landing Pages & CRO">Landing Pages &amp; CRO</option>
+                    <option value="WhatsApp & CRM Automation">WhatsApp &amp; CRM Automation</option>
+                    <option value="Full-Stack Project Retainer">Full-Stack Project Retainer</option>
+                  </select>
+                  <div class="invalid-feedback">Please select a project or service type.</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="contactBudget" class="form-label">Estimated Monthly Ad Budget</label>
+                  <select class="form-select" id="contactBudget">
+                    <option value="" selected>Select monthly budget range (optional)...</option>
+                    <option value="Under 2.5 Lakhs">Under ₹2.5 Lakhs / month</option>
+                    <option value="2.5 - 5 Lakhs">₹2.5 – ₹5 Lakhs / month</option>
+                    <option value="5 - 10 Lakhs">₹5 – ₹10 Lakhs / month</option>
+                    <option value="10 Lakhs+">₹10 Lakhs+ / month</option>
+                  </select>
+                </div>
+
+                <div class="col-12">
+                  <label for="contactMessage" class="form-label">Project Details &amp; Location</label>
+                  <textarea
+                    class="form-control"
+                    id="contactMessage"
+                    rows="4"
+                    placeholder="Share project city, ticket size, launch stage, or monthly site-visit target..."
+                  ></textarea>
+                </div>
+
+                <div class="col-12 mt-3">
+                  <button type="submit" class="btn btn-gold w-100 py-3">
+                    Request Free Consultation <i class="bi bi-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       What Happens Next Strip (Warm Ivory Contrast)
+       ===================================================================== -->
+  <section class="dg-mission-section section-padding">
+    <div class="container">
+      <div class="text-center mx-auto mb-5" style="max-width: 640px;">
+        <span class="section-eyebrow section-eyebrow-dark justify-content-center">What To Expect</span>
+        <h2 class="section-title display-6 text-dark mb-2">Your 3-Step Discovery Experience</h2>
+        <p class="mb-0" style="color: var(--dg-text-muted-light);">
+          Zero generic sales pitch—every consultation comes with actionable market insights for your project.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="dg-mission-card">
+            <span class="dg-mission-icon"><i class="bi bi-search"></i></span>
+            <h3 class="h5 fw-bold text-dark mb-2">1. Micro-Market Audit</h3>
+            <p class="small mb-0" style="color: var(--dg-text-muted-light);">
+              We review competing launches in your locality, search demand volume, and current ad creative benchmarks.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="dg-mission-card">
+            <span class="dg-mission-icon"><i class="bi bi-graph-up"></i></span>
+            <h3 class="h5 fw-bold text-dark mb-2">2. CPL &amp; Visit Forecast</h3>
+            <p class="small mb-0" style="color: var(--dg-text-muted-light);">
+              You receive realistic projections for cost per qualified lead, walk-in ratios, and channel budget split.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="dg-mission-card">
+            <span class="dg-mission-icon"><i class="bi bi-rocket-takeoff"></i></span>
+            <h3 class="h5 fw-bold text-dark mb-2">3. 10-Day Launch Plan</h3>
+            <p class="small mb-0" style="color: var(--dg-text-muted-light);">
+              Clear timeline covering landing page design, ad production, OTP verification, and CRM integration.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       Footer
+       ===================================================================== -->
+  <footer class="dg-footer">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-4">
+          <a class="dg-brand mb-3" href="index.html">
+            <svg width="42" height="34" viewBox="0 0 64 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="footerGold" x1="0" y1="0" x2="64" y2="52" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FFE594" />
+                  <stop offset="50%" stop-color="#F2B839" />
+                  <stop offset="100%" stop-color="#BA7A12" />
+                </linearGradient>
+              </defs>
+              <path d="M18 33V16L25 12V31" stroke="url(#footerGold)" stroke-width="2.4" stroke-linejoin="round" />
+              <path d="M25 30V7L34 3V29" fill="url(#footerGold)" fill-opacity="0.22" stroke="url(#footerGold)" stroke-width="2.4" stroke-linejoin="round" />
+              <path d="M34 29V11L43 16V31" stroke="url(#footerGold)" stroke-width="2.4" stroke-linejoin="round" />
+              <path d="M5 42C16 29 31 24 58 39" stroke="url(#footerGold)" stroke-width="3.2" stroke-linecap="round" />
+            </svg>
+            <div class="dg-brand-text">
+              <span class="dg-brand-name">Digital <span>Gruming</span></span>
+              <span class="dg-brand-tagline">Grow &bull; Connect &bull; Sell</span>
+            </div>
+          </a>
+          <p class="small mb-3" style="color: var(--dg-text-muted-dark); max-width: 320px;">
+            Performance-driven real estate digital marketing agency turning property projects into qualified site visits
+            and faster inventory sales.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="contact-us.html" class="dg-social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="contact-us.html" class="dg-social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="contact-us.html" class="dg-social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="tel:7042079328" class="dg-social-btn" aria-label="Call Digital Gruming"><i class="bi bi-telephone-fill"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2 offset-lg-1">
+          <h4 class="h6 fw-bold text-white mb-3">Quick Links</h4>
+          <ul class="list-unstyled mb-0">
+            <li><a href="index.html" class="dg-footer-link">Home</a></li>
+            <li><a href="about-us.html" class="dg-footer-link">About Us</a></li>
+            <li><a href="index.html#why-us" class="dg-footer-link">Why Us</a></li>
+            <li><a href="index.html#process" class="dg-footer-link">Our Process</a></li>
+            <li><a href="index.html#testimonials" class="dg-footer-link">Testimonials</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="h6 fw-bold text-white mb-3">Services</h4>
+          <ul class="list-unstyled mb-0">
+            <li><a href="index.html#services" class="dg-footer-link">Google Ads</a></li>
+            <li><a href="index.html#services" class="dg-footer-link">Meta Ads</a></li>
+            <li><a href="index.html#services" class="dg-footer-link">Social Media Optimization</a></li>
+            <li><a href="index.html#why-us" class="dg-footer-link">Why We Are Different</a></li>
+            <li><a href="contact-us.html" class="dg-footer-link">CRM &amp; Funnel Audits</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h4 class="h6 fw-bold text-white mb-3">Support &amp; Audits</h4>
+          <ul class="list-unstyled mb-3">
+            <li><a href="index.html#faqs" class="dg-footer-link">FAQs</a></li>
+            <li><a href="contact-us.html" class="dg-footer-link">Contact Strategy Desk</a></li>
+          </ul>
+          <button
+            type="button"
+            class="btn btn-outline-gold btn-sm px-3 py-2"
+            data-bs-toggle="modal"
+            data-bs-target="#consultationModal"
+          >
+            Schedule Discovery Call <i class="bi bi-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center pt-4 gap-2 small" style="color: var(--dg-text-muted-dark);">
+        <div>&copy; <span id="currentYear">2026</span> Digital Gruming. All Rights Reserved.</div>
+        <div>Crafted for High-Growth Real Estate Brands</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       Free Consultation Modal
+       ===================================================================== -->
+  <div class="modal fade dg-modal" id="consultationModal" tabindex="-1" aria-labelledby="consultationModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content p-2">
+        <div class="modal-header border-bottom border-secondary border-opacity-25">
+          <div>
+            <span class="small text-uppercase text-gold fw-bold">Free 20-Min Strategy Audit</span>
+            <h3 class="modal-title h5 fw-bold text-white" id="consultationModalLabel">
+              Book Your Real Estate Growth Consultation
+            </h3>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="modalConsultForm" class="needs-validation" novalidate>
+            <div class="mb-3">
+              <label for="modalName" class="form-label small fw-semibold">Your Name *</label>
+              <input type="text" class="form-control" id="modalName" placeholder="Full Name" pattern="[A-Za-z\s]{2,}" data-validate="alpha" required />
+              <div class="invalid-feedback">Please enter your name using letters only (min 2 characters).</div>
+            </div>
+            <div class="mb-3">
+              <label for="modalPhone" class="form-label small fw-semibold">Phone / WhatsApp Number *</label>
+              <input type="tel" class="form-control" id="modalPhone" placeholder="e.g. 7042079328" inputmode="numeric" pattern="[0-9]{10,15}" minlength="10" maxlength="15" data-validate="digits" required />
+              <div class="invalid-feedback">Please enter a valid phone number (10–15 digits only).</div>
+            </div>
+            <div class="mb-3">
+              <label for="modalProject" class="form-label small fw-semibold">Project Type *</label>
+              <select class="form-select" id="modalProject" required>
+                <option value="" selected disabled>Select property category...</option>
+                <option value="Residential High-Rise">Residential High-Rise</option>
+                <option value="Luxury Villas / Plots">Luxury Villas / Plots</option>
+                <option value="Commercial / Retail">Commercial / Retail</option>
+                <option value="Channel Partner / Brokerage">Channel Partner / Brokerage</option>
+              </select>
+              <div class="invalid-feedback">Please select your project type.</div>
+            </div>
+            <button type="submit" class="btn btn-gold w-100 mt-2">
+              Confirm Free Consultation <i class="bi bi-arrow-right"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="backToTopBtn" class="dg-back-to-top" type="button" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+
+  <!-- Custom JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
